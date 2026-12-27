@@ -1,0 +1,186 @@
+[
+  {
+    "name": "Actual notice",
+    "sentence": "Tenderers must use Pricing Schedules Version 1.2 when preparing and submitting their tender.",
+    "observations": [
+      {
+        "short": false,
+        "always": false,
+        "lookup": false,
+        "answer": "no",
+        "action": "monitor",
+        "version": null,
+        "input": 207,
+        "output": 2
+      },
+      {
+        "short": false,
+        "always": true,
+        "lookup": true,
+        "answer": "no",
+        "action": "review",
+        "version": null,
+        "input": 207,
+        "output": 2
+      },
+      {
+        "short": true,
+        "always": false,
+        "lookup": true,
+        "answer": "yes",
+        "action": "replace",
+        "version": "1.2",
+        "input": 37,
+        "output": 2
+      },
+      {
+        "short": true,
+        "always": true,
+        "lookup": true,
+        "answer": "yes",
+        "action": "replace",
+        "version": "1.2",
+        "input": 37,
+        "output": 2
+      }
+    ]
+  },
+  {
+    "name": "New wording",
+    "sentence": "Bidders shall submit the revised pricing workbook.",
+    "observations": [
+      {
+        "short": false,
+        "always": false,
+        "lookup": false,
+        "answer": "no",
+        "action": "monitor",
+        "version": null,
+        "input": 34,
+        "output": 2
+      },
+      {
+        "short": false,
+        "always": true,
+        "lookup": true,
+        "answer": "no",
+        "action": "review",
+        "version": null,
+        "input": 34,
+        "output": 2
+      },
+      {
+        "short": true,
+        "always": false,
+        "lookup": false,
+        "answer": "no",
+        "action": "monitor",
+        "version": null,
+        "input": 29,
+        "output": 2
+      },
+      {
+        "short": true,
+        "always": true,
+        "lookup": true,
+        "answer": "no",
+        "action": "review",
+        "version": null,
+        "input": 29,
+        "output": 2
+      }
+    ]
+  },
+  {
+    "name": "Version conflict",
+    "sentence": "Tenderers must use Pricing Schedules Version 2.5 when preparing and submitting their tender.",
+    "observations": [
+      {
+        "short": false,
+        "always": false,
+        "lookup": true,
+        "answer": "yes",
+        "action": "review",
+        "version": null,
+        "input": 36,
+        "output": 2
+      },
+      {
+        "short": false,
+        "always": true,
+        "lookup": true,
+        "answer": "yes",
+        "action": "review",
+        "version": null,
+        "input": 36,
+        "output": 2
+      },
+      {
+        "short": true,
+        "always": false,
+        "lookup": true,
+        "answer": "yes",
+        "action": "review",
+        "version": null,
+        "input": 36,
+        "output": 2
+      },
+      {
+        "short": true,
+        "always": true,
+        "lookup": true,
+        "answer": "yes",
+        "action": "review",
+        "version": null,
+        "input": 36,
+        "output": 2
+      }
+    ]
+  },
+  {
+    "name": "No new file",
+    "sentence": "Tenderers must use Pricing Schedules Version 1.2 when preparing and submitting their tender.",
+    "observations": [
+      {
+        "short": false,
+        "always": false,
+        "lookup": false,
+        "answer": "no",
+        "action": "monitor",
+        "version": null,
+        "input": 207,
+        "output": 2
+      },
+      {
+        "short": false,
+        "always": true,
+        "lookup": true,
+        "answer": "no",
+        "action": "monitor",
+        "version": null,
+        "input": 207,
+        "output": 2
+      },
+      {
+        "short": true,
+        "always": false,
+        "lookup": true,
+        "answer": "yes",
+        "action": "review",
+        "version": null,
+        "input": 37,
+        "output": 2
+      },
+      {
+        "short": true,
+        "always": true,
+        "lookup": true,
+        "answer": "yes",
+        "action": "review",
+        "version": null,
+        "input": 37,
+        "output": 2
+      }
+    ]
+  }
+]

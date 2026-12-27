@@ -1,0 +1,16 @@
+# Local runtime, downloads, generated measurements and credentials
+.venv/
+venv/
+vendor/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env*
+*.log
+*.dsn
+*.pem
+*.key
+agent/model/
+agent/results/
+.DS_Store
+Thumbs.db
