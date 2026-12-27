@@ -1,0 +1,14 @@
+{
+  "publisher": "Cabinet Office",
+  "retrieved": "2026-12-27T06:31:17+00:00",
+  "license": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "releases": [
+    {
+      "date": "2026-12-24T12:48:04Z",
+      "bids": "2027-01-22T12:00:00Z",
+      "questions": "2027-01-15T12:00:00Z",
+      "changes": [],
+      "docs": []
+    }
+  ]
+}
